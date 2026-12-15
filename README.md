@@ -4,6 +4,14 @@ Business Analytics graduate interested in Business Analysis, ERP, Business Intel
 
 ## Featured Projects
 
+### Self-Hosted Photo Storage & Backup System
+
+Linux-based private photo storage system built using repurposed 
+hardware, Docker and Immich, featuring secure remote access, 
+automated encrypted backups and scheduled system downtime.
+
+- [Project Repository](YOUR-REPOSITORY-URL)
+
 ### Inspector Weeds
 AI-powered weed detection and treatment planning system for oil palm plantations using DeepLabV3+, Python, PHP, MySQL, and dashboard analytics.
 
