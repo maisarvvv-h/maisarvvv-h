@@ -11,7 +11,7 @@ AI-powered weed detection and treatment planning system for oil palm plantations
 - [Website Repository](https://github.com/maisarvvv-h/inspector-weeds-website)
 - [Model Development Repository](https://github.com/maisarvvv-h/inspector-weeds-model-development)
 
-### Self-Hosted Photo Storage & Backup System
+### Self-Hosted Photo Storage & Backup Server
 
 Linux-based private photo storage system built using repurposed 
 hardware, Docker and Immich, featuring secure remote access, 
